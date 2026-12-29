@@ -1,23 +1,726 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<title>2027 투싼 풀체인지 보험료 산정·할증·특약 기준 정리</title>
+<meta name="description" content="2027년 적용 5세대 투싼 풀체인지(NX5) 가솔린·하이브리드 차량가액 구조, 경력인정, 차량 5부제·UBI 할인특약, 자차 자기부담금 손익분기 시뮬레이션 3종 총정리.">
+<meta name="author" content="투싼 풀체인지 보험료 에디터">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="투싼 풀체인지 보험료 인사이트">
+<meta property="og:title" content="2027 투싼 풀체인지 보험료 산정·할증·특약 기준 정리">
+<meta property="og:description" content="5세대 디 올 뉴 투싼(NX5) 트림별 보험료 영향 요소, 2027년 자동차보험 표준약관 변화, 첫차·대물한도·자차 손익분기 시뮬레이션을 한눈에 확인하세요.">
+<meta property="article:published_time" content="2026-12-29T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-29T09:00:00+09:00">
+<meta name="twitter:card" content="summary">
+<!-- ▼ 배포 전 URL 수정은 이 한 블록(canonical, og:url, WebSite/WebPage 연결)만 변경하세요 ▼ -->
+<link rel="canonical" href="https://aidinfod.aipickinsure.com/">
+<meta property="og:url" content="https://aidinfod.aipickinsure.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aidinfod.aipickinsure.com/#website",
+      "url": "https://aidinfod.aipickinsure.com/",
+      "name": "투싼 풀체인지 보험료 인사이트"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "url": "https://aidinfod.aipickinsure.com/",
+      "isPartOf": { "@id": "https://aidinfod.aipickinsure.com/#website" }
+    }
+  ]
+}
+</script>
+<!-- ▲ 여기까지만 수정하면 HTML 본문·하단 JSON-LD는 수정 불필요 ▲ -->
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#0f4c81;--accent-soft:#eff6ff;--warn:#fef3c7;--warn-ink:#78350f}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.72;font-size:16px}
+.site-header{background:#0f172a;color:#f8fafc;padding:14px 20px;font-size:14px;font-weight:700;letter-spacing:-0.01em}
+.container{max-width:920px;margin:0 auto;padding:24px 18px 48px}
+.article-wrap{background:var(--card);border:1px solid #e2e8f0;border-radius:12px;padding:28px 24px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+h1{font-size:1.85rem;line-height:1.3;margin:0 0 16px;color:#0f172a;letter-spacing:-0.02em}
+h2{font-size:1.38rem;line-height:1.38;margin:36px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--accent);color:var(--accent)}
+h3{font-size:1.12rem;line-height:1.42;margin:24px 0 10px;color:#1e293b}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:6px}
+.byline{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:0.88rem;color:var(--muted);padding:12px 14px;background:#f1f5f9;border-radius:8px;margin-bottom:18px}
+.byline span strong{color:var(--ink)}
+.bluf-box{background:var(--accent-soft);border-left:4px solid var(--accent);padding:16px 18px;border-radius:0 8px 8px 0;margin-bottom:20px}
+.bluf-title{font-weight:700;color:var(--accent);margin-bottom:6px;font-size:0.98rem}
+.methodology-box{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:18px;margin:20px 0 24px}
+.methodology-box h2{font-size:1.08rem;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.methodology-dl{margin:0;display:grid;grid-template-columns:1fr;gap:8px}
+.methodology-dl dt{font-weight:700;color:#1e293b;font-size:0.93rem}
+.methodology-dl dd{margin:0 0 6px;font-size:0.92rem;color:#334155}
+.official-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;padding-left:0;list-style:none}
+.official-links a{display:inline-block;padding:5px 10px;background:#ffffff;border:1px solid #94a3b8;border-radius:6px;color:var(--accent);text-decoration:none;font-size:0.86rem;font-weight:600}
+.official-links a:hover{background:var(--accent-soft)}
+.toc{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:8px;padding:16px 18px;margin-bottom:26px}
+.toc-title{font-weight:700;font-size:0.96rem;margin-bottom:8px;color:#0f172a}
+.toc ol{margin:0;padding-left:20px;font-size:0.93rem}
+.toc a{color:var(--accent);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.table-wrap{width:100%;overflow-x:auto;margin:16px 0 22px;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:0.91rem;background:#ffffff}
+caption{caption-side:top;text-align:left;font-weight:700;padding:10px 12px;background:#e2e8f0;color:#0f172a;font-size:0.92rem}
+th,td{border-top:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+thead th{background:#f1f5f9;color:#0f172a;font-weight:700;white-space:nowrap}
+tbody th{background:#f8fafc;font-weight:600;color:#1e293b}
+.sim-card{border:1px solid var(--line);border-radius:10px;padding:18px;margin:18px 0;background:#ffffff}
+.sim-badge{display:inline-block;background:var(--accent);color:#ffffff;font-size:0.8rem;font-weight:700;padding:3px 9px;border-radius:4px;margin-bottom:8px}
+.note-box{background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:12px 14px;font-size:0.92rem;margin:14px 0}
+.faq-item{border-bottom:1px solid #e2e8f0;padding:10px 0 14px}
+.faq-item:last-child{border-bottom:none}
+.site-footer{max-width:920px;margin:20px auto 0;padding:18px;font-size:0.85rem;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:640px){
+.container{padding:12px 10px 32px}
+.article-wrap{padding:18px 14px}
+h1{font-size:1.45rem}
+h2{font-size:1.22rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "name": "2027 투싼 풀체인지 보험료 산정·할증·특약 기준 정리",
+      "description": "2027년 적용 5세대 투싼 풀체인지(NX5) 가솔린·하이브리드 차량가액 구조, 경력인정, 차량 5부제·UBI 할인특약, 자차 자기부담금 손익분기 시뮬레이션 3종 총정리.",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "mainEntity": { "@id": "#article" }
+    },
+    {
+      "@type": "Article",
+      "@id": "#article",
+      "headline": "2027 투싼 풀체인지 보험료 산정·할증·특약 기준 정리",
+      "description": "5세대 디 올 뉴 투싼(NX5) 파워트레인별 보험료 영향 요소, 운전경력 인정 및 할인할증 등급, 2027년 약관 개정사항, 조건 변경 전후 실전 시뮬레이션 3선을 분석합니다.",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "mainEntityOfPage": { "@id": "#webpage" },
+      "author": { "@id": "#author" },
+      "publisher": { "@id": "#publisher" },
+      "about": [
+        { "@type": "Thing", "name": "투싼 풀체인지 보험료" },
+        { "@type": "DefinedTerm", "name": "자동차보험 할인할증등급" },
+        { "@type": "DefinedTerm", "name": "차량모델등급 제도" }
+      ],
+      "mentions": [
+        { "@type": "Thing", "name": "디 올 뉴 투싼 5세대 NX5" },
+        { "@type": "Thing", "name": "차량 5부제 할인 특약" },
+        { "@type": "Thing", "name": "물적사고 할증기준금액" },
+        { "@type": "Thing", "name": "가입경력 인정제도" },
+        { "@type": "Thing", "name": "전기차 화재안심보험" }
+      ],
+      "citation": [
+        "자동차손해배상 보장법",
+        "금융감독원 자동차보험 표준약관",
+        "금융위원회 자동차보험 경력인정기준 개선방안",
+        "금융위원회 차량 5부제 할인 특약 운영방안",
+        "보험개발원 차량모델등급 및 차량기준가액 제도"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "#publisher",
+      "name": "투싼 풀체인지 보험료 인사이트"
+    },
+    {
+      "@type": "Person",
+      "@id": "#author",
+      "name": "투싼 풀체인지 보험료 에디터",
+      "jobTitle": "투싼 풀체인지 보험료 약관·제도 데이터 분석 에디터",
+      "description": "국내 자동차보험 표준약관, 보험개발원 차량모델등급·기준가액 공시, 금융위원회 제도 개선 자료를 교차 분석해 신차·친환경차 보험료 구조를 정리하는 데이터 에디터입니다.",
+      "knowsAbout": [
+        "투싼 풀체인지 보험료",
+        "자동차보험 표준약관",
+        "차량모델등급 및 차량기준가액",
+        "가입경력 인정제도",
+        "할인할증등급 및 사고건수요율",
+        "친환경차 및 전기차 전용 특약"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "투싼 풀체인지 가솔린과 하이브리드 중 보험료가 더 비싼 모델은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "동일 운전자와 동일 특약 조건에서는 차량 출고가가 트림별 약 475만 원에서 500만 원 높은 투싼 풀체인지 1.6 터보 하이브리드 모델의 자기차량손해(자차) 보험료가 가솔린 모델보다 높게 산출됩니다. 두 모델 모두 배기량은 1,598cc로 동일해 대인배상과 대물배상의 기본 요율 차이는 크지 않지만, 하이브리드 전용 전동화 부품과 높은 차량기준가액이 자차 담보에 반영되기 때문입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "첫차로 투싼 풀체인지를 사면서 부모님 밑 경력인정을 등록하면 얼마나 줄어드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "만 24세 이하 또는 운전경력 1년 미만 최초 가입자는 보험가입경력요율 할증으로 3년 이상 경력자(기준 지수 100.0) 대비 약 1.38배 수준의 기본 요율이 적용됩니다. 부모님 명의 자동차보험의 종피보험자 등으로 인정된 경력 3년을 등록하면 가입경력 할증이 해소되어, 동일 조건 기준 체감 보험료가 약 27%에서 45% 내외까지 낮아질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "투싼 풀체인지도 2026년 신설된 차량 5부제 할인 특약 2%를 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 개인용 자동차보험에 가입한 투싼 풀체인지 1.6 터보 가솔린과 1.6 터보 하이브리드는 차량가액이 5,000만 원 미만(시작가 3,140만~4,270만 원)이고 순수 전기차가 아니므로 차량 5부제 할인 특약 가입 대상에 포함됩니다. 차량번호 끝자리에 해당하는 지정 요일에 운행을 자제하면 전 보험사 공통으로 연간 보험료의 2%를 만기 시 환급받습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "물적사고 할증기준금액 200만 원 이내로 자차 수리를 하면 보험료가 안 오르나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 대물배상과 자기차량손해 지급보험금 합계가 200만 원 이하이면 사고점수가 0.5점으로 산정되어 할인할증등급(1Z~29P) 자체의 즉각적인 하락은 유예되지만, 직전 3년 사고건수별 특성요율(NCR) 가산과 3년 무사고 할인 정지로 인해 갱신 보험료는 인상될 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "자차 자기부담금 20%에 최저 20만 원·최고 50만 원 조건이면 수리비별 부담액은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "인정 손해액의 20%를 계산한 뒤 하한 20만 원과 상한 50만 원 범위 안에서 결정됩니다. 예를 들어 인정 수리비가 70만 원이면 20%인 14만 원이 아니라 최저한도인 20만 원을 부담하고, 150만 원이면 30만 원, 400만 원 이상이면 20% 계산값이 80만 원이라도 최고한도인 50만 원만 부담합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "투싼 풀체인지 하이브리드 사고 시 렌트카(대차)는 소나타나 준중형 세단으로만 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 금융감독원의 자동차보험 대차료 지급기준 개선안에 따라 SUV 차량은 일반 세단이 아닌 동급의 SUV 차량 최저 대여요금을 한도로 대차료가 산정됩니다. 또한 하이브리드 차량은 1,598cc 내연기관에 추가된 배터리 출력을 감안해 동일 모델 내연기관 또는 상위 배기량 환산 기준이 적용되므로 피해 시 동급 준중형·중형급 SUV 대여 기준을 확인할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운전자 범위를 부부 한정에서 가족 한정으로 당일 변경하면 바로 운전해도 보상되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일반적인 운전자 범위 변경과 임시운전자특약은 보험료를 정산한 날의 밤 24시(다음 날 0시)부터 효력이 발생하므로, 당일 낮에 바로 운전하다 사고가 나면 보상받지 못합니다. 당일 즉시 운행이 필요한 경우에는 실시간 임시운전자특약(차량 사진 등록 등 별도 조건 충족 시)이나 운전자 본인이 직접 가입하는 원데이자동차보험을 이용해야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  투싼 풀체인지 보험료 인사이트 · 2027 자동차보험 약관·요율 분석
+</header>
+
+<div class="container">
+<main>
+<article class="article-wrap">
+  <header>
+    <h1>2027년 투싼 풀체인지(5세대 NX5) 보험료 산정 기준·특약·실전 시뮬레이션</h1>
+    <div class="byline">
+      <span><strong>발행 주체:</strong> 투싼 풀체인지 보험료 인사이트</span>
+      <span><strong>작성자:</strong> 투싼 풀체인지 보험료 에디터 (약관·제도 데이터 분석 에디터)</span>
+      <span><strong>적용 대상 연도:</strong> 2027년형 기준</span>
+      <span><strong>최초 작성일:</strong> <time datetime="2026-12-29">2026년 12월 29일</time></span>
+      <span><strong>최종 팩트체크 검증일:</strong> <time datetime="2026-12-29">2026년 12월 29일</time></span>
+    </div>
+
+    <div class="bluf-box">
+      <div class="bluf-title">핵심 결론 (BLUF)</div>
+      <p>2026년 10월 계약 개시된 5세대 <strong>디 올 뉴 투싼(NX5)</strong>은 1.6 터보 가솔린(3,140만~3,790만 원)과 1.6 터보 하이브리드(3,615만~4,270만 원, 세제혜택 기준) 두 파워트레인으로 운영되며, 배기량(1,598cc)은 같아도 하이브리드 모델이 차량기준가액 차이로 자기차량손해(자차) 보험료가 더 높게 산출됩니다. 다만 9에어백과 첨단 주행보조 기본화, 차량가액 5,000만 원 미만 조건에 따른 차량 5부제 특약(2% 환급), 마일리지·커넥티드 안전운전 특약을 결합하면 체감 보험료를 크게 낮출 수 있습니다.</p>
+    </div>
+  </header>
+
+  <section class="methodology-box" aria-labelledby="methodology-title">
+    <h2 id="methodology-title">작성·검증 주체 및 산정 기준·공식 조회 경로</h2>
+    <dl class="methodology-dl">
+      <dt>작성자 전문분야 및 데이터 검증 원칙</dt>
+      <dd>본 문서는 자동차손해배상 보장법, 금융감독원 자동차보험 표준약관, 금융위원회 제도 개선안, 보험개발원 차량모델등급·차량기준가액 공시, 손해보험협회 상품 비교공시 등 1차 공적 자료를 교차 검증해 작성했습니다.</dd>
+      <dt>기준 지수(100.0) 산정 및 개인별 확정 금액 조회 원칙</dt>
+      <dd>보험료는 가입자의 연령, 무사고 경력, 보험사별 손해율과 분기별 차량기준가액에 따라 달라지므로, 임의의 확정 금액을 추정하지 않고 표준 요율(기준 지수 100.0) 대비 상대 증감률과 공식 공시 할인율 범위를 제시합니다. 세부 트림별 기준가액과 개인별 견적은 아래 공적 기관 공식 시스템에서 직접 조회할 수 있습니다.</dd>
+      <dt>공적 기관 공식 조회 경로</dt>
+      <dd>
+        <ul class="official-links">
+          <li><a href="https://www.kidi.or.kr/" target="_blank" rel="noopener noreferrer">보험개발원 (차량기준가액·모델등급 조회)</a></li>
+          <li><a href="https://www.e-insmarket.or.kr/" target="_blank" rel="noopener noreferrer">보험다모아 (공식 보험료 비교공시)</a></li>
+          <li><a href="https://kpub.knia.or.kr/" target="_blank" rel="noopener noreferrer">손해보험협회 공시실 (특약·요율 비교)</a></li>
+          <li><a href="https://www.fss.or.kr/" target="_blank" rel="noopener noreferrer">금융감독원 (표준약관·대차료 기준)</a></li>
+          <li><a href="https://www.fsc.go.kr/" target="_blank" rel="noopener noreferrer">금융위원회 (경력인정·5부제 특약 정책)</a></li>
+        </ul>
+      </dd>
+    </dl>
+  </section>
+
+  <nav class="toc" aria-label="문서 목차" data-nosnippet>
+    <div class="toc-title">문서 목차</div>
+    <ol>
+      <li><a href="#sec1">투싼 풀체인지(5세대 NX5) 보험료 산정 구조와 기본 원리</a></li>
+      <li><a href="#sec2">연령·운전경력·할인할증 등급 기준 및 첫차 경력인정 요건</a></li>
+      <li><a href="#sec3">2027년 핵심 할인 특약·요율 및 전기차 전용 특약 비교</a></li>
+      <li><a href="#sec4">실무 분쟁·예외 기준: 흔한 오해 vs 실제 규정 대조표</a></li>
+      <li><a href="#sec5">조건 변경 전·후 실전 시뮬레이션 3종 및 가입 실행 절차</a></li>
+      <li><a href="#sec6">투싼 풀체인지 보험료 자주 묻는 질문 (FAQ)</a></li>
+    </ol>
+  </nav>
+
+  <section id="sec1">
+    <h2>1. 투싼 풀체인지(5세대 NX5) 보험료 산정 구조와 기본 원리</h2>
+    <p><strong>투싼 풀체인지(5세대 NX5)의 자동차보험료는 대인·대물 배상과 자기차량손해(자차) 담보에 차량기준가액, 보험개발원 차량모델등급(1~26등급), 운전자 위험요율, 할인 특약을 곱해 산출됩니다.</strong> 5세대 디 올 뉴 투싼은 1.6 터보 가솔린과 1.6 터보 하이브리드 모두 배기량이 1,598cc로 동일하므로 대인·대물 기본 요율 구간은 같지만, 트림별 출고가와 부품 구성 차이로 인해 자기차량손해 보험료에서 격차가 발생합니다 (근거: 보험개발원 차량모델등급 및 차량기준가액 제도, 2027년형 제원 기준).</p>
+
+    <h3>가솔린 vs 하이브리드·트림별 보험료 영향 요소</h3>
+    <p>디 올 뉴 투싼은 H-Pick, 익스클루시브, XRT, 인스퍼레이션 4개 트림으로 구성되며 기본 트림부터 9에어백과 플레오스 커넥트, 서라운드 뷰 모니터 등 안전·디지털 사양이 탑재됩니다. 하이브리드 모델은 가솔린 대비 트림별 차량가격이 약 475만 원에서 500만 원 높게 책정되어 자차 보험가액이 상승하며, XRT 트림은 전용 외관 범퍼·그릴·휠 아치 가니시가 적용되어 파손 시 부품 단가와 수리 범위가 자차 요율 평가에 영향을 미칩니다. 신차 출고 직후에는 보험개발원의 RCAR 저속충돌시험(15km/h)과 부품 수리성 평가, 이전 세대 통계 등을 토대로 차량모델등급이 책정되며, 26등급에 가까울수록 자차 보험료가 낮아집니다 (근거: 보험개발원 차량모델등급 요율차등화 제도).</p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>표 1. 5세대 투싼 풀체인지(NX5) 파워트레인·트림별 자동차보험 산정 영향 비교 (2027년형 기준)</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분 항목</th>
+            <th scope="col">1.6 터보 가솔린 (NX5)</th>
+            <th scope="col">1.6 터보 하이브리드 (NX5)</th>
+            <th scope="col">보험료 산정 핵심 영향</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">출고 가격 범위 (트림 4종)</th>
+            <td>3,140만~3,790만 원 (옵션 포함 최대 약 4,030만 원)</td>
+            <td>3,615만~4,270만 원 (세제혜택 기준, 옵션 포함 최대 약 4,510만 원)</td>
+            <td>차량기준가액 상승분만큼 자기차량손해 담보 기본 보험료 증가</td>
+          </tr>
+          <tr>
+            <th scope="row">배기량 및 출력</th>
+            <td>1,598cc / 최고출력 193마력</td>
+            <td>1,598cc + 전기모터 / 합산 245마력</td>
+            <td>배기량 기준 동일(1,600cc 이하), 단 대차료는 하이브리드 배터리 감안 산정</td>
+          </tr>
+          <tr>
+            <th scope="row">차량모델등급 적용 범위</th>
+            <td>1~26등급 (1~5등급 간 약 10%, 6~26등급 간 약 5% 차등)</td>
+            <td>1~26등급 (전동화 부품·손상성·수리성 별도 반영)</td>
+            <td>보험개발원 분기별 기준가액·연간 최대 2등급 한도 조정</td>
+          </tr>
+          <tr>
+            <th scope="row">기본 안전·첨단 특약 유리성</th>
+            <td>9에어백·플레오스 커넥트·서라운드 뷰 기본(H-Pick)</td>
+            <td>가솔린 동일 안전사양 + 전동화 커넥티드 기능</td>
+            <td>첨단안전장치·커넥티드카 안전운전 특약 요건 충족 용이</td>
+          </tr>
+          <tr>
+            <th scope="row">2026 신설 차량 5부제 특약</th>
+            <td>가입 가능 (차량가액 5,000만 원 미만 개인용)</td>
+            <td>가입 가능 (차량가액 5,000만 원 미만 개인용)</td>
+            <td>만기 시 5부제 준수 기간 비례 연간 보험료 2% 환급</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec2">
+    <h2>2. 연령·운전경력·할인할증 등급 기준 및 첫차 경력인정 요건</h2>
+    <p><strong>자동차보험료의 개인별 차이는 할인할증등급(1Z~29P), 보험가입경력요율(최대 3년), 운전자 연령 한정 특약 세 가지 축에서 결정됩니다.</strong> 최초 가입자는 기본 등급인 11Z와 경력 1년 미만 할증 요율이 동시에 적용되므로, 만 26세 이상이나 30세 이상 연령 한정 및 부모님·배우자 밑 운전경력 등록 여부에 따라 초기 보험료가 2배 가까이 벌어집니다 (근거: 금융위원회 자동차보험 경력인정기준 개선방안 및 손해보험 요율 체계).</p>
+
+    <h3>할인할증등급(1Z~29P)과 가입경력요율 작동 원리</h3>
+    <p>우량할인·불량할증등급은 1Z(최고 할증)부터 29P(최고 우량)까지 총 29개 등급 구간으로 나뉘며, 1등급 이동 시 통상 약 7.1%p 안팎의 요율 변동이 발생합니다. 무사고를 유지하면 매년 1등급씩 올라 할인율이 커지고, 18년 이상 장기 무사고 요건을 충족해 보호등급(P)에 도달하면 사고점수 1점 이하 사고에서 등급 하락이 면제됩니다. 반면 보험가입경력요율은 3년 이상 경력자를 기준 지수 100.0으로 볼 때 1년 미만 최초 가입자에게 약 138.1 수준의 할증을 적용하므로, 첫차 구매 전 가족 보험의 종피보험자 경력이나 군 운전병·관공서·장기렌터카 경력을 최대 3년까지 합산 등록하는 것이 핵심입니다 (근거: 금융위원회 보도자료 및 보험개발원 참조요율).</p>
+
+    <h3>첫차 가입 시 부모님 밑 경력인정 vs 단독 가입과 경력단절 재가입 기준</h3>
+    <p>만 20대 사회초년생이 부모님 차량의 가족 한정 특약에 종피보험자로 등록해 운전했다면, 추후 본인 명의 투싼 풀체인지를 출고할 때 최대 3년의 가입경력을 인정받아 초기 할증을 면제받을 수 있습니다. 또한 배우자 특약의 종피보험자로 무사고 운전을 한 배우자가 이혼·사망·분거 등으로 본인 명의 보험을 분리 가입할 경우에도 가입경력(최대 3년)뿐 아니라 무사고 경력까지 동일하게 인정되어 약 20~30%의 추가 인하 효과가 발생합니다. 아울러 3년 이상 자동차보험 미가입(경력단절) 후 재가입하더라도 과거 장기 무사고 등급이 11Z로 일괄 초기화되지 않고 일정 수준 우량등급을 합리적으로 반영하는 개선 기준이 적용됩니다 (근거: 금융위원회 자동차보험 경력인정기준 개선방안).</p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>표 2. 할인할증등급 및 가입경력요율 구간별 상대 보험료 지수 (무사고 3년 이상 11Z 기준 지수 100.0 환산)</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분 항목</th>
+            <th scope="col">세부 등급·경력 구간</th>
+            <th scope="col">공시 요율 범위 (보험사별 상이)</th>
+            <th scope="col">표준 대비 상대 지수 (100.0 기준)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">할인할증 최고 할증</th>
+            <td>1Z 등급 (반복 중대사고)</td>
+            <td>180.5% ~ 195.0% 수준</td>
+            <td>약 240.0 ~ 250.0</td>
+          </tr>
+          <tr>
+            <th scope="row">할인할증 최초 기본</th>
+            <td>11Z 등급 (신규 최초 가입)</td>
+            <td>73.0% ~ 78.0% 수준</td>
+            <td>100.0 (기준)</td>
+          </tr>
+          <tr>
+            <th scope="row">할인할증 중기 우량</th>
+            <td>18Z 등급 (7년 이상 무사고)</td>
+            <td>47.0% ~ 53.0% 수준</td>
+            <td>약 60.0 ~ 68.0</td>
+          </tr>
+          <tr>
+            <th scope="row">할인할증 장기 보호</th>
+            <td>29P 등급 (18년 이상 무사고)</td>
+            <td>30.0% ~ 32.0% 수준</td>
+            <td>약 38.0 ~ 41.0</td>
+          </tr>
+          <tr>
+            <th scope="row">가입경력요율 할증</th>
+            <td>가입경력 1년 미만 (미인정)</td>
+            <td>3년 이상 대비 138.1% 수준</td>
+            <td>138.1</td>
+          </tr>
+          <tr>
+            <th scope="row">가입경력요율 해소</th>
+            <td>가입경력 3년 이상 인정 완료</td>
+            <td>100.0% (경력 할증 소멸)</td>
+            <td>100.0</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec3">
+    <h2>3. 2027년 핵심 할인 특약·요율 및 전기차 전용 특약 비교</h2>
+    <p><strong>투싼 풀체인지 보험료를 실질적으로 낮추려면 마일리지, UBI 안전운전, 첨단안전장치, 자녀할인, 차량 5부제 특약을 중복 조합해 적용해야 합니다.</strong> 특히 5세대 투싼은 기본 트림부터 첨단 운전자 보조와 플레오스 커넥트 기반 통신 기능을 갖추고 있고 차량가액이 5,000만 원 미만이어서, 기존 특약과 2026년 신설된 차량 5부제 특약을 모두 활용하기에 유리한 조건을 갖추고 있습니다 (근거: 손해보험협회 자동차보험 할인형 특별약관 공시 및 금융위원회 발표).</p>
+
+    <h3>투싼 NX5 핵심 할인 특약 조합 구조</h3>
+    <p>마일리지(주행거리) 특약은 2022년 4월부터 전 보험사 계약에 자동 포함되는 후정산형 특약으로, 계기판 사진 또는 커넥티드 주행거리 확인을 거치면 연간 1,000~3,000km 이하 구간에서 최대 31~47%(일부 조건 최대 52%대)까지 환급됩니다. UBI 안전운전 특약은 티맵·네이버지도·카카오내비·현대차 커넥티드카 점수가 보험사 기준(통상 70~81점 이상, 최근 6개월 500km 이상 주행)을 넘으면 4~30.5%를 즉시 할인합니다. 여기에 2026년 신설된 차량 5부제 특약은 개인용 승용차(차량가액 5,000만 원 미만, 전기차 제외) 차주가 번호 끝자리 지정 요일에 운행을 자제하면 만기 시 연간 보험료의 2%를 환급해 주며, 마일리지 특약과 중복 가입이 가능합니다 (근거: 금융위원회 차량 5부제 특약 운영방안 및 손해보험협회 공시실).</p>
+
+    <h3>대물배상 2억 vs 10억 차이와 전기차 전용 특약·화재안심보험 기준</h3>
+    <p>대물배상 한도를 의무가입 최소 수준(2,000만 원)이나 2억 원에서 10억 원으로 상향해도 연간 추가 보험료는 통상 수천 원에서 1만 원대 안팎에 불과하지만, 고가 수입차·다중 추돌·지하주차장 시설물 사고 시 배상 안전망이 5배로 넓어집니다. 한편 투싼 풀체인지와 함께 순수 전기차(EV) 구매를 저울질하는 운전자라면 일반 하이브리드에 없는 전기차 전용 특약(배터리 신품가액 감가상각 차액 보상, 충전 중 화재·폭발·감전 위험 보장, 대물배상 20억 원 확장)과 2026년 7월 1일 시행된 정책성 <strong>전기차 화재안심보험</strong>(주차·충전 중 화재로 인한 제3자 대물피해 사고당 최대 150억 원, 연간 450억 원 보상, 최초 등록 10년 이내 참여 제작사 차량 자동 적용) 구조를 구분해 확인해야 합니다 (근거: 손해보험협회 공시 및 정부 전기차 화재안심보험 제도).</p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>표 3. 주요 자동차보험 할인 특약 및 친환경차·전기차 전용 특약 요건·할인율 범위 (2026~2027 공시 기준)</caption>
+        <thead>
+          <tr>
+            <th scope="col">특약 명칭</th>
+            <th scope="col">적용 대상 및 핵심 요건</th>
+            <th scope="col">통상 할인율·보상 범위</th>
+            <th scope="col">투싼 NX5·전기차 적용 체크포인트</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">마일리지 (주행거리)</th>
+            <td>연간 환산 주행거리 구간 충족 후 계기판 등 증빙 제출</td>
+            <td>구간별 8% ~ 47% 환급 (소량 주행 최대 52%대)</td>
+            <td>자동 가입이나 만기 시 주행거리 사진 미제출 시 환급 불가</td>
+          </tr>
+          <tr>
+            <th scope="row">UBI 안전운전 (내비·커넥티드)</th>
+            <td>티맵·네이버·카카오·커넥티드카 70~81점 이상, 500km 이상</td>
+            <td>보험사·점수별 약 4.0% ~ 30.5% 할인</td>
+            <td>플레오스 커넥트 연동 커넥티드카 점수 활용 가능 여부 확인</td>
+          </tr>
+          <tr>
+            <th scope="row">첨단안전장치 할인</th>
+            <td>긴급제동(AEB)·차선이탈·전방충돌·HUD·어라운드뷰 장착</td>
+            <td>장치 조합별 약 1.4% ~ 13.0% 할인</td>
+            <td>H-Pick 기본 서라운드 뷰 및 스마트 센스 옵션 장착 시 증빙</td>
+          </tr>
+          <tr>
+            <th scope="row">자녀사랑 할인</th>
+            <td>태아 또는 만 6~11세 이하 자녀 보유 (가족관계증명서 등)</td>
+            <td>자녀 연령·다자녀별 약 1.6% ~ 20.1% 할인</td>
+            <td>부부·1인 한정 등 운전자 범위에 따라 할인율 차등 적용</td>
+          </tr>
+          <tr>
+            <th scope="row">차량 5부제 할인 (2026 신설)</th>
+            <td>개인용 승용, 차량가액 5,000만 원 미만, 지정 요일 비운행</td>
+            <td>전 보험사 동일 연 보험료 2% 만기 환급</td>
+            <td>투싼 NX5 가솔린·하이브리드 해당, 전기차·수소차 제외</td>
+          </tr>
+          <tr>
+            <th scope="row">블랙박스·대중교통·걸음수</th>
+            <td>블랙박스 장착, 대중교통 월 25~50회 이용, 걸음수 달성</td>
+            <td>블랙박스 1~7%, 대중교통 4~8% 등</td>
+            <td>순정 빌트인캠 적용 시 블랙박스 특약 인정 기준 사전 확인</td>
+          </tr>
+          <tr>
+            <th scope="row">전기차 전용 특약 (EV 비교 시)</th>
+            <td>배터리 신품가액 보상, 충전 중 감전·폭발, 화재안심보험</td>
+            <td>배터리 감가 차액 전액, 제3자 화재 150억 원</td>
+            <td>투싼 HEV 비대상이나 EV 비교 시 자차·대물 20억 확장 필수 확인</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec4">
+    <h2>4. 실무 분쟁·예외 기준: 흔한 오해 vs 실제 규정 대조표</h2>
+    <p><strong>자동차보험 가입과 보상 실무에서는 공동명의 경력 인정, 자차 자기부담금 200만 원 할증 유예, SUV 대차료 기준, 중도 변경 효력 시점을 잘못 이해해 분쟁이 가장 빈번하게 발생합니다.</strong> 특히 2026년 9월 시행된 경상환자(상해 12~14급) 향후치료비 원칙적 폐지 및 8주 초과 치료 심사 절차, 2027년 시행 예정인 파손 스마트워치 보상 및 대물 견인비 명확화 기준까지 함께 숙지해야 사고 처리 손실을 막을 수 있습니다 (근거: 금융감독원 자동차보험 표준약관 및 2026~2027 보험제도 개선안).</p>
+
+    <h3>핵심 실무 분기점 4가지 해설</h3>
+    <ul>
+      <li><strong>공동명의 가입 기준:</strong> 부부나 부모-자녀 공동명의로 투싼 풀체인지를 등록할 때는 지분율이 높은 1인 또는 지분이 같을 때 대표 소유자 1인이 기명피보험자가 되며, 공동명의자 중 1인이 이미 보유한 우량 할인할증등급을 활용하려면 반드시 자동차등록증상 대표 소유자·지분 구조와 보험증권상 기명피보험자 일치 여부를 확인해야 합니다.</li>
+      <li><strong>자차 자기부담금과 물적사고 200만 원 기준:</strong> 자기부담금 비율 20%(최저 20만 원~최고 50만 원)는 수리비 결제 시 운전자가 내는 몫이며, 물적사고 할증기준금액 200만 원은 대물+자차 지급보험금 합계가 200만 원을 넘는지 판단하는 할증 기준선입니다. 200만 원 이하이면 사고점수가 0.5점으로 평가되어 등급(Z) 하락은 피하지만, 사고건수별 특성요율(NCR)과 무사고 할인 정지로 갱신 보험료가 오를 수 있습니다.</li>
+      <li><strong>하이브리드·고출력 전기차 대차료 기준:</strong> 금융감독원 대차료 지급기준 개선에 따라 SUV 사고 시 일반 세단이 아닌 동급 SUV의 최저 대여요금 한도로 대차가 제공됩니다. 하이브리드는 추가 배터리 용량을 감안해 동일 모델 내연기관 기준을 적용하며, 수입·고출력 전기차는 출력 220kW 이상 대형(배기량 2.2 수준), 390kW 이상 초대형(배기량 3,500cc 수준)으로 상향 산정됩니다.</li>
+      <li><strong>중도 변경 효력 발생 시점:</strong> 운전자 범위 확대(부부→가족), 연령 한정 하향, 일반 임시운전자특약 추가는 변경 보험료를 납입한 날의 24시(다음 날 0시)부터 효력이 시작됩니다. 단, 신차·중고차 인도 10일 이내 최초 신규 가입과 의무보험, 일부 보험사의 차량 사진 촬영 기반 실시간 특약은 보험료 영수 시점부터 적용됩니다.</li>
+    </ul>
+
+    <div class="table-wrap">
+      <table>
+        <caption>표 4. 투싼 풀체인지 자동차보험 실무 흔한 오해 vs 실제 규정 대조표 (2027년 약관 기준)</caption>
+        <thead>
+          <tr>
+            <th scope="col">분쟁·오해 항목</th>
+            <th scope="col">운전자의 흔한 오해</th>
+            <th scope="col">실제 약관·제도 규정 (팩트)</th>
+            <th scope="col">실무 의사결정 기준</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">물적사고 200만 원 이하 처리</th>
+            <td>200만 원 이하로 수리하면 내년 보험료가 전혀 안 오른다.</td>
+            <td>사고점수 0.5점으로 등급 하락은 유예되나 사고건수요율·무사고할인 상실로 인상 가능</td>
+            <td>소액(50만 원 내외) 수리는 자비 처리와 3년 갱신 인상분 비교 필수</td>
+          </tr>
+          <tr>
+            <th scope="row">자차 자기부담금 20%</th>
+            <td>수리비 60만 원이면 20%인 12만 원만 내면 된다.</td>
+            <td>할증기준 200만 원 조건 시 최저 자기부담금 20만 원이 적용(최고 50만 원)</td>
+            <td>수리비 100만 원 미만 구간은 정률 20%보다 최소 20만 원이 적용됨</td>
+          </tr>
+          <tr>
+            <th scope="row">중도 특약 변경 시점</th>
+            <td>모바일 앱으로 가족 추가 결제했으니 1시간 뒤 운전해도 된다.</td>
+            <td>일반 계약 변경 및 단기운전자특약은 당일 24시(익일 00시)부터 효력 개시</td>
+            <td>당일 즉시 운행 시 실시간 특약 지원 여부 확인 또는 원데이보험 가입</td>
+          </tr>
+          <tr>
+            <th scope="row">경상환자 합의금(2026~2027)</th>
+            <td>12~14급 가벼운 염좌도 예전처럼 향후치료비 합의금을 받는다.</td>
+            <td>2026년 갱신 가해차량 사고부터 경상환자 향후치료비 원칙적 폐지, 8주 초과 시 심사</td>
+            <td>치료비·위자료·휴업손해 중심 보상 전환, 장기 치료 시 진료기록 입증 필요</td>
+          </tr>
+          <tr>
+            <th scope="row">차량가액과 출고 옵션</th>
+            <td>할인받은 실구매가나 중고차 시세대로 자차 보상이 나온다.</td>
+            <td>보험개발원 분기별 차량기준가액표 + 출고 시 추가 부속품 가액 합산 기준</td>
+            <td>출고 후 튜닝·고급 옵션 장착 시 부속품 가액 별도 고지 여부 확인</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec5">
+    <h2>5. 조건 변경 전·후 실전 시뮬레이션 3종 및 가입 실행 절차</h2>
+    <p><strong>투싼 풀체인지 보험료는 동일 차량이라도 경력인정, 대물배상 한도, 할인특약과 자차 처리 여부에 따라 3년간 총 유지비용이 수십만 원에서 수백만 원까지 달라집니다.</strong> 아래 3가지 실전 시뮬레이션은 보험개발원 참조요율과 2027년 적용 제도를 바탕으로 기준 지수(100.0) 및 공시 비율로 산출한 의사결정 모델입니다 (근거: 금융위원회·보험개발원·손해보험협회 공시 기준).</p>
+
+    <div class="sim-card">
+      <span class="sim-badge">시뮬레이션 1 · 첫차 가입경력 인정</span>
+      <h3>사례 1. 첫차 기준: 부모님 밑 경력인정 등록 전 vs 등록 후 요율 변화</h3>
+      <p><strong>전제 조건:</strong> 만 24세 사회초년생이 투싼 풀체인지 1.6 터보 가솔린 H-Pick(3,140만 원)을 본인 단독 명의로 최초 가입(기본 11Z 등급, 만 24세 이상 한정, 자차 포함)하는 상황에서 부모님 자동차보험 종피보험자 운전경력 3년을 등록하기 전과 후를 비교합니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>표 5. 첫차 가입 시 가입경력 3년 인정 전·후 적용 요율 및 상대 보험료 지수 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col">비교 항목</th>
+              <th scope="col">변경 전 (경력 미등록)</th>
+              <th scope="col">변경 후 (부모 보험 3년 경력인정)</th>
+              <th scope="col">변화 폭 및 해석</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">할인할증 등급</th>
+              <td>11Z 등급 (최초 기본)</td>
+              <td>11Z 등급 (배우자 분리 시 무사고 반영 가능)</td>
+              <td>본인 최초 가입 시 등급은 11Z 동일 시작</td>
+            </tr>
+            <tr>
+              <th scope="row">보험가입경력요율</th>
+              <td>1년 미만 구간 (약 138.1% 적용)</td>
+              <td>3년 이상 구간 (100.0% 적용)</td>
+              <td>경력 할증 38.1%p 즉시 제거</td>
+            </tr>
+            <tr>
+              <th scope="row">연간 보험료 상대 지수</th>
+              <td>138.1 (기준 대비 +38.1% 부담)</td>
+              <td>100.0 (표준 요율 달성)</td>
+              <td>최초 가입 대비 약 27.6% 절감 (금감원 사례 최대 46%대 인하)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>결과 해석:</strong> 가입경력 인정 신청은 보험 가입 시점뿐 아니라 가입 후에도 사후 신청해 차액을 환급받을 수 있습니다. 첫차 출고 직후 부모님 차량 종피보험자 등록 이력을 증빙하면 별도 운전자 범위 확대 없이도 1년 차 보험료 부담의 약 4분의 1 이상을 즉시 낮출 수 있습니다.</p>
+    </div>
+
+    <div class="sim-card">
+      <span class="sim-badge">시뮬레이션 2 · 대물배상 2억 vs 10억 &amp; 화재 배상</span>
+      <h3>사례 2. 대물배상 2억 원 vs 10억 원 설정 및 고가차·전기차 화재 배상 비교</h3>
+      <p><strong>전제 조건:</strong> 30대 무사고 운전자(18Z 등급)가 투싼 풀체인지를 출퇴근·지하주차장 이용 환경에서 운행하며 대물배상 한도를 2억 원으로 둘 때와 10억 원(전기차 비교 시 대물 20억 확장 및 화재안심보험 병행)으로 상향할 때의 비용·리스크를 비교합니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>표 6. 대물배상 2억 원 vs 10억 원 설정 및 대형 사고 시 배상 한도·초과 부담 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col">시나리오·구분</th>
+              <th scope="col">대물배상 2억 원 설정</th>
+              <th scope="col">대물배상 10억 원 설정</th>
+              <th scope="col">전기차 화재안심보험·확장 특약 (비교)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1사고당 대물 보상 한도</th>
+              <td>2억 원 한도</td>
+              <td>10억 원 한도</td>
+              <td>확장 특약 최대 20억 / 화재안심 최대 150억</td>
+            </tr>
+            <tr>
+              <th scope="row">상대 보험료 증가 폭</th>
+              <td>기준 지수 100.0</td>
+              <td>약 100.5 ~ 101.2 (연 수천 원~1만 원대 차이)</td>
+              <td>전기차 특약 추가 가입 시 소폭 가산</td>
+            </tr>
+            <tr>
+              <th scope="row">수입차·다중 추돌(손해 3.5억)</th>
+              <td>1.5억 원 본인 자비 배상 발생</td>
+              <td>3.5억 원 전액 보험 처리 (자기부담 없음)</td>
+              <td>10억 원 한도 내 전액 처리</td>
+            </tr>
+            <tr>
+              <th scope="row">지하주차장 연쇄 피해(손해 12억)</th>
+              <td>10억 원 본인 파산 위험 노출</td>
+              <td>2억 원 초과분 본인 부담 발생</td>
+              <td>전기차 화재안심보험 대상 시 사고당 150억 이내 보장</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>결과 해석:</strong> 대물배상 2억 원에서 10억 원으로 한도를 5배 높여도 전체 보험료 증가율은 약 0.5%에서 1.2% 수준에 그칩니다. 반면 2중 이상 다중 추돌이나 고가 수입차·전기차 전손, 주차장 시설물 파손이 겹치면 2억 원은 쉽게 초과하므로, 투싼 풀체인지 출고 시 대물배상은 최소 5억~10억 원 이상으로 설정하는 것이 손익비 면에서 압도적으로 유리합니다.</p>
+    </div>
+
+    <div class="sim-card">
+      <span class="sim-badge">시뮬레이션 3 · 특약 조합 &amp; 자차 200만 원 손익분기</span>
+      <h3>사례 3. 할인특약 풀조합 체감 할인 및 자차 자기부담금·할증기준 200만 원 분기</h3>
+      <p><strong>전제 조건:</strong> 만 35세 운전자(15Z 등급, 부부 한정)가 투싼 풀체인지 1.6 터보 하이브리드 인스퍼레이션(4,270만 원)을 연간 7,000km 주행 조건으로 가입할 때 특약 조합 효과와, 단독 주차장 접촉사고 발생 시 수리비 규모(120만 원 vs 240만 원)에 따른 자차 처리 손익분기점을 비교합니다(자차 자기부담금 20%, 최저 20만~최고 50만 원, 물적사고 할증기준 200만 원 설정).</p>
+      <div class="table-wrap">
+        <table>
+          <caption>표 7. 투싼 NX5 하이브리드 특약 조합 할인 효과 및 단독사고 수리비별 자차 손익분기 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col">구분 시나리오</th>
+              <th scope="col">적용 조건 및 계산 구조</th>
+              <th scope="col">체감 보험료 지수·본인 부담</th>
+              <th scope="col">갱신 할증 영향 및 최적 선택</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">특약 적용 전 (기본)</th>
+              <td>할인특약 미선택 상태 (부부 한정만 적용)</td>
+              <td>기본 지수 100.0</td>
+              <td>할인 누락 상태 (다이렉트·특약 미활용)</td>
+            </tr>
+            <tr>
+              <th scope="row">특약 풀조합 적용 후</th>
+              <td>마일리지(7천km 이하)+커넥티드 안전운전+첨단안전장치+차량 5부제(2%)</td>
+              <td>복합 할인 반영 시 지수 약 58.0 ~ 68.0 수준</td>
+              <td>약 32% ~ 42% 수준의 복합 절감 효과 기대</td>
+            </tr>
+            <tr>
+              <th scope="row">자차 수리비 120만 원 발생</th>
+              <td>자기부담금 20% = 24만 원 본인 부담, 보험사 지급 96만 원</td>
+              <td>지급액 96만 원 (200만 원 이하)</td>
+              <td>등급(Z) 유지(0.5점)되나 3년 무사고할인 정지·건수요율 반영</td>
+            </tr>
+            <tr>
+              <th scope="row">자차 수리비 240만 원 발생</th>
+              <td>자기부담금 20% = 48만 원 본인 부담, 보험사 지급 192만 원 (기준 이하)</td>
+              <td>지급액 192만 원 (200만 원 이하)</td>
+              <td>48만 원 초과 이득 커서 자차 처리가 자비 수리보다 유리</td>
+            </tr>
+            <tr>
+              <th scope="row">자차 수리비 320만 원 발생</th>
+              <td>20%는 64만 원이나 최고한도 50만 원 적용, 보험사 지급 270만 원</td>
+              <td>지급액 270만 원 (200만 원 초과)</td>
+              <td>사고점수 1점 부과로 1등급 하락 + 3년 할증, 자차 처리 필수 구간</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>결과 해석:</strong> 주의할 핵심 포인트는 물적사고 할증기준금액 200만 원의 판정 기준이 정비소 총 견적서 금액이 아니라 <strong>자기부담금을 공제한 뒤 보험사가 실제 지급한 보험금 합계</strong>라는 점입니다. 위 사례처럼 수리비가 240만 원이라도 자기부담금 48만 원을 빼면 보험사 지급액은 192만 원이므로 200만 원 이하(0.5점) 구간에 머뭅니다. 반대로 60만~80만 원 이하의 경미한 외판 스크래치는 최저 자기부담금 20만 원과 향후 3년간 무사고 할인 정지 손실을 합산하면 자비 수리(또는 환입)가 더 유리할 수 있으므로, 보험사 보상과에 3년 예상 할증액을 사전 시뮬레이션한 뒤 청구 여부를 결정해야 합니다.</p>
+    </div>
+
+    <h3>투싼 풀체인지 출고 전·후 보험 가입 실행 4단계</h3>
+    <ol>
+      <li><strong>차대번호 확인 및 차량기준가액 조회:</strong> 출고 예정일 3~5일 전 영업사원으로부터 차대번호 또는 임시등록 정보를 받아 보험개발원 공시 기준과 보험사 다이렉트 견적에서 트림·옵션(스마트 센스, 빌트인캠 등) 누락 여부를 확인합니다.</li>
+      <li><strong>운전자 범위·경력·한도 세팅:</strong> 부부·1인·가족 한정과 최저 운전자 연령을 맞춘 뒤, 대물배상은 10억 원, 물적사고 할증기준금액은 200만 원, 자기부담금은 20%(최저 20만~최고 50만 원)로 설정합니다.</li>
+      <li><strong>중복 할인특약 일괄 등록:</strong> 마일리지 특약 확인, 플레오스 커넥티드카 또는 내비게이션 안전운전 점수 연동, 첨단안전장치·자녀할인 증빙, 차량 5부제 특약(개인용 5,000만 원 미만 대상) 참여 신청을 진행합니다.</li>
+      <li><strong>신차 책임개시 시점 점검:</strong> 신차 최초 신규 가입은 보험료 결제 시점부터 보장이 시작되지만, 기존 차량을 팔고 승계하거나 차량 대체 처리를 할 때는 증권상 책임개시 시각(원칙적 당일 24시 또는 대체 승인 시각)을 반드시 확인한 뒤 운행합니다.</li>
+    </ol>
+  </section>
+
+  <section id="sec6">
+    <h2>6. 투싼 풀체인지 보험료 자주 묻는 질문 (FAQ)</h2>
+
+    <div class="faq-item">
+      <h3>투싼 풀체인지 가솔린과 하이브리드 중 보험료가 더 비싼 모델은 무엇인가요?</h3>
+      <p>동일 운전자와 동일 특약 조건에서는 차량 출고가가 트림별 약 475만 원에서 500만 원 높은 투싼 풀체인지 1.6 터보 하이브리드 모델의 자기차량손해(자차) 보험료가 가솔린 모델보다 높게 산출됩니다. 두 모델 모두 배기량은 1,598cc로 동일해 대인배상과 대물배상의 기본 요율 차이는 크지 않지만, 하이브리드 전용 전동화 부품과 높은 차량기준가액이 자차 담보에 반영되기 때문입니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>첫차로 투싼 풀체인지를 사면서 부모님 밑 경력인정을 등록하면 얼마나 줄어드나요?</h3>
+      <p>만 24세 이하 또는 운전경력 1년 미만 최초 가입자는 보험가입경력요율 할증으로 3년 이상 경력자(기준 지수 100.0) 대비 약 1.38배 수준의 기본 요율이 적용됩니다. 부모님 명의 자동차보험의 종피보험자 등으로 인정된 경력 3년을 등록하면 가입경력 할증이 해소되어, 동일 조건 기준 체감 보험료가 약 27%에서 45% 내외까지 낮아질 수 있습니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>투싼 풀체인지도 2026년 신설된 차량 5부제 할인 특약 2%를 받을 수 있나요?</h3>
+      <p>네, 개인용 자동차보험에 가입한 투싼 풀체인지 1.6 터보 가솔린과 1.6 터보 하이브리드는 차량가액이 5,000만 원 미만(시작가 3,140만~4,270만 원)이고 순수 전기차가 아니므로 차량 5부제 할인 특약 가입 대상에 포함됩니다. 차량번호 끝자리에 해당하는 지정 요일에 운행을 자제하면 전 보험사 공통으로 연간 보험료의 2%를 만기 시 환급받습니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>물적사고 할증기준금액 200만 원 이내로 자차 수리를 하면 보험료가 안 오르나요?</h3>
+      <p>아닙니다. 대물배상과 자기차량손해 지급보험금 합계가 200만 원 이하이면 사고점수가 0.5점으로 산정되어 할인할증등급(1Z~29P) 자체의 즉각적인 하락은 유예되지만, 직전 3년 사고건수별 특성요율(NCR) 가산과 3년 무사고 할인 정지로 인해 갱신 보험료는 인상될 수 있습니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>자차 자기부담금 20%에 최저 20만 원·최고 50만 원 조건이면 수리비별 부담액은 얼마인가요?</h3>
+      <p>인정 손해액의 20%를 계산한 뒤 하한 20만 원과 상한 50만 원 범위 안에서 결정됩니다. 예를 들어 인정 수리비가 70만 원이면 20%인 14만 원이 아니라 최저한도인 20만 원을 부담하고, 150만 원이면 30만 원, 400만 원 이상이면 20% 계산값이 80만 원이라도 최고한도인 50만 원만 부담합니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>투싼 풀체인지 하이브리드 사고 시 렌트카(대차)는 소나타나 준중형 세단으로만 나오나요?</h3>
+      <p>아닙니다. 금융감독원의 자동차보험 대차료 지급기준 개선안에 따라 SUV 차량은 일반 세단이 아닌 동급의 SUV 차량 최저 대여요금을 한도로 대차료가 산정됩니다. 또한 하이브리드 차량은 1,598cc 내연기관에 추가된 배터리 출력을 감안해 동일 모델 내연기관 또는 상위 배기량 환산 기준이 적용되므로 피해 시 동급 준중형·중형급 SUV 대여 기준을 확인할 수 있습니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>운전자 범위를 부부 한정에서 가족 한정으로 당일 변경하면 바로 운전해도 보상되나요?</h3>
+      <p>일반적인 운전자 범위 변경과 임시운전자특약은 보험료를 정산한 날의 밤 24시(다음 날 0시)부터 효력이 발생하므로, 당일 낮에 바로 운전하다 사고가 나면 보상받지 못합니다. 당일 즉시 운행이 필요한 경우에는 실시간 임시운전자특약(차량 사진 등록 등 별도 조건 충족 시)이나 운전자 본인이 직접 가입하는 원데이자동차보험을 이용해야 합니다.</p>
+    </div>
+  </section>
+
+  <aside class="note-box">
+    <strong>데이터 기준 안내:</strong> 본 페이지의 차량 제원 및 가격은 2026년 10월 공개된 5세대 디 올 뉴 투싼(NX5) 국내 사양 기준이며, 할인율 범위와 표준약관 기준은 2026년 12월 29일 현재 확인된 금융당국·보험개발원·손해보험협회 공시 자료를 기반으로 작성되었습니다.
+  </aside>
+</article>
+</main>
+</div>
+
+<footer class="site-footer" data-nosnippet>
+  <p><strong>발행 주체:</strong> 투싼 풀체인지 보험료 인사이트 | <strong>작성자:</strong> 투싼 풀체인지 보험료 에디터 | <strong>데이터 기준일:</strong> <time datetime="2026-12-29">2026년 12월 29일</time></p>
+  <p><strong>면책 고지:</strong> 본 문서는 자동차보험 제도 및 요율 구조에 대한 이해를 돕기 위한 정보 제공 목적의 자료입니다. 실제 보험료, 특약 할인율, 자기부담금 및 보상 한도는 가입자의 사고 이력과 각 손해보험사의 최신 약관·공시 요율에 따라 달라지므로 최종 계약 체결 전 가입 보험사의 상품설명서와 약관을 반드시 확인하시기 바랍니다.</p>
+</footer>
+</body>
 </html>
